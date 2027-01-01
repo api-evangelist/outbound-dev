@@ -64,5 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-outbound.dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://outbound.dev/
+Outbound.dev provides an MCP server and API for outbound sales, enabling lead discovery, email and phone retrieval, and engagement via email and LinkedIn. Operated by Alula Labs, Inc., it offers usage‑based pricing with no seat limits, and integrates with AI assistants like Claude, ChatGPT, and Grok. The platform includes free tools, documentation, and a sign‑up portal for early access.
+
+**Areas:** API · LeadGeneration · Outreach · MCP · SalesAutomation
+
+## outbound.dev on APIs.io
+
+Everything profiled for outbound.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/outbound-dev/](https://apis.io/providers/outbound-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [outbound.dev Account API](https://apis.io/apis/outbound-dev/outbound-dev-account-api/) — The calling key and its organization, its rate limits, and revoking the key.
+- [outbound.dev Accounts API](https://apis.io/apis/outbound-dev/outbound-dev-accounts-api/) — Connect the mailboxes and LinkedIn seats that campaigns and the inbox send from, and look after them.
+- [outbound.dev Billing API](https://apis.io/apis/outbound-dev/outbound-dev-billing-api/) — The balance, the ledger of every change to it, and the price list.
+- [outbound.dev Campaigns API](https://apis.io/apis/outbound-dev/outbound-dev-campaigns-api/) — Email and LinkedIn campaigns: their steps, the people they enroll, their queue of messages, templates, the knowledge hubs and writing styles AI steps are…
+- [outbound.dev Companies API](https://apis.io/apis/outbound-dev/outbound-dev-companies-api/) — Search companies, count matches, name one company by its name, domain or LinkedIn page, and list its people.
+- [outbound.dev Enrichment API](https://apis.io/apis/outbound-dev/outbound-dev-enrichment-api/) — Find people's work emails and phone numbers: one person, a batch of people, or a list.
+- [outbound.dev Folders API](https://apis.io/apis/outbound-dev/outbound-dev-folders-api/) — Group lists of one kind into folders.
+- [outbound.dev Inbox API](https://apis.io/apis/outbound-dev/outbound-dev-inbox-api/) — Read and answer the conversations of your mailboxes and LinkedIn seats, and send new messages and invitations.
+- [outbound.dev Jobs API](https://apis.io/apis/outbound-dev/outbound-dev-jobs-api/) — Long tasks a call started: their progress, what they produced and what they were charged, and stopping them.
+- [outbound.dev Lists API](https://apis.io/apis/outbound-dev/outbound-dev-lists-api/) — Keep people or companies in lists: create and change lists, page through their rows, and add or remove people.
+- [outbound.dev People API](https://apis.io/apis/outbound-dev/outbound-dev-people-api/) — Search people with filters, a saved search or a plain-language query, count matches and look up filter values.
+- [outbound.dev Saved searches API](https://apis.io/apis/outbound-dev/outbound-dev-saved-searches-api/) — Keep a search under a title and run it again, for people or for companies.
+- [outbound.dev Sign Up API](https://apis.io/apis/outbound-dev/outbound-dev-sign-up-api/) — Get an account and an API key from an agent: the person approves once by email, then the agent collects the key.
+- [outbound.dev Usage and requests API](https://apis.io/apis/outbound-dev/outbound-dev-usage-and-requests-api/) — Calls and spend by day, and the record of every request of the last 30 days.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [outbound.dev Agentic Access](https://apis.io/agentic-access/outbound-dev/outbound-dev-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Outbound Dev Context](https://apis.io/jsonld/outbound-dev/outbound-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [outbound.dev API Rules](https://apis.io/rules/outbound-dev/outbound-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [outbound.dev Authentication](https://apis.io/security/outbound-dev/outbound-dev-authentication/)
+- [outbound.dev Domain Security](https://apis.io/security/outbound-dev/outbound-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://outbound.dev/)
+- [Documentation](https://docs.outbound.dev/)
+- [Getting started](https://docs.outbound.dev/quickstart)
+- [API reference](https://docs.outbound.dev/api-reference/people/search-people)
+- [Pricing](https://outbound.dev/pricing)
+- [Sign up](https://console.outbound.dev/sign-up)
+- [Blog](https://outbound.dev/blog)
+- [Terms of service](https://outbound.dev/terms)
+- [Privacy policy](https://outbound.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.46.3 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 58.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 36.2 |
+
+**Agent readiness 71.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | partial |
+| Ratelimit Headers Declared | partial |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/outbound-dev/](https://apis.io/providers/outbound-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for outbound.dev: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/outbound-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
